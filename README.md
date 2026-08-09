@@ -14,3 +14,23 @@ This library package owes a great deal of thanks to [DevTank](https://devtank.co
 ## KiCAD Setup Notes
 
 `git submodule add https://github.com/PhilipMcGaw/common_kicad KiCAD/Common`
+
+
+
+
+### other notes
+
+update submodule
+
+git submodule update --recursive --remote
+
+Add the submodule
+
+rm -r KiCAD/Common
+git add -A
+git commit -m "remove standalone common folder"
+git push
+git submodule add https://github.com/PhilipMcGaw/common_kicad KiCAD/Common
+git add -A
+git commit -m "Submodule common folder"
+git push
