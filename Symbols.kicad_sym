@@ -531,99 +531,63 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -12.7 16.51 0)
+			(at -17.78 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
 		)
-		(property "Value" "ATtiny1614-Arduino"
-			(at 2.54 -16.51 0)
+		(property "Value" "ATtiny1616-Arduino"
+			(at 0 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
+			(effects (font (size 1.27 1.27)) (justify left top))
 		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 0.508 -22.098 0)
+		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
+			(effects (font (size 1.27 1.27) (italic yes)))
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny1614-data-sheet-40001995A.pdf"
-			(at 2.286 -23.876 0)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATtiny1614-16-17-DataSheet-DS40002204A.pdf"
+			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "20MHz, 16kB Flash, 2kB SRAM, 256B EEPROM, SOIC-14"
-			(at 0.762 -23.368 0)
+		(property "Description" "20MHz, 16kB Flash, 2kB SRAM, 256B EEPROM, SOIC-20, Arduino pin mapping (megaTinyCore)"
+			(at 0 -25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "ki_keywords" "AVR 8bit Microcontroller tinyAVR Arduino"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "ki_fp_filters" "SOIC*3.9x8.7mm*P1.27mm*"
+		(property "ki_fp_filters" "SOIC*7.5x12.8mm*P1.27mm*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(symbol "ATtiny1616-Arduino_0_1"
 			(rectangle
-				(start -12.7 15.24)
-				(end 12.7 -15.24)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
+				(start -17.78 12.7)
+				(end 17.78 -12.7)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
 			)
 		)
 		(symbol "ATtiny1616-Arduino_1_1"
 			(pin power_in line
-				(at 0 17.78 270)
+				(at 0 15.24 270)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -641,9 +605,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 10.16 180)
+				(at -20.32 10.16 0)
 				(length 2.54)
-				(name "~A0/D0"
+				(name "~A4/D0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -659,9 +623,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 7.62 180)
+				(at -20.32 7.62 0)
 				(length 2.54)
-				(name "~A1/D1"
+				(name "~A5/D1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -677,9 +641,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 5.08 180)
+				(at -20.32 5.08 0)
 				(length 2.54)
-				(name "A2/D2"
+				(name "A6/D2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -695,9 +659,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 2.54 180)
+				(at -20.32 2.54 0)
 				(length 2.54)
-				(name "A3/D3"
+				(name "A7/D3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -713,9 +677,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 2.54 0)
+				(at -20.32 0 0)
 				(length 2.54)
-				(name "D4/RXD"
+				(name "A8/D4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -731,9 +695,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 5.08 0)
+				(at -20.32 -2.539999999999999 0)
 				(length 2.54)
-				(name "~D5/TXD"
+				(name "A9/D5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -749,9 +713,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 0 180)
+				(at -20.32 -5.08 0)
 				(length 2.54)
-				(name "~A6/D6_SDA"
+				(name "D6/RXD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -767,9 +731,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -2.54 180)
+				(at -20.32 -7.620000000000001 0)
 				(length 2.54)
-				(name "~A7/D7_SCL"
+				(name "~D7/TXD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -785,9 +749,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 10.16 0)
+				(at -20.32 -10.16 0)
 				(length 2.54)
-				(name "~{RESET}/UPDI"
+				(name "~A10/D8_SDA"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -803,16 +767,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -2.54 0)
+				(at 20.32 10.16 180)
 				(length 2.54)
-				(name "A8/D8_MOSI"
+				(name "~A3/D16_SCK"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "11"
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -821,9 +785,117 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -5.08 0)
+				(at 20.32 7.62 180)
 				(length 2.54)
-				(name "A9/D9_MISO"
+				(name "A2/D15_MISO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 5.08 180)
+				(length 2.54)
+				(name "A1/D14_MOSI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 2.54 180)
+				(length 2.54)
+				(name "A0/D17_UPDI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 0 180)
+				(length 2.54)
+				(name "D13/PC3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 -2.539999999999999 180)
+				(length 2.54)
+				(name "D12/PC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 -5.08 180)
+				(length 2.54)
+				(name "~D11/PC1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 -7.620000000000001 180)
+				(length 2.54)
+				(name "~D10/PC0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -839,16 +911,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -7.62 0)
+				(at 20.32 -10.16 180)
 				(length 2.54)
-				(name "~A10/D10_SCK"
+				(name "~A11/D9_SCL"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "13"
+				(number "11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -857,7 +929,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -17.78 90)
+				(at 0 -15.24 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -866,7 +938,7 @@
 						)
 					)
 				)
-				(number "14"
+				(number "20"
 					(effects
 						(font
 							(size 1.27 1.27)
