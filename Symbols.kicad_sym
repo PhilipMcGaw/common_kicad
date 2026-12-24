@@ -171,7 +171,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ATtiny1614-Arduino"
+	(symbol "ATtiny1614"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -188,7 +188,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "ATtiny1614-Arduino"
+		(property "Value" "ATtiny1614"
 			(at 2.54 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -211,7 +211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny1614-data-sheet-40001995A.pdf"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny1614-16-17-DataSheet-DS40002204A.pdf"
 			(at 2.286 -23.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -233,7 +233,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "AVR 8bit Microcontroller tinyAVR Arduino"
+		(property "ki_keywords" "AVR 8bit Microcontroller tinyAVR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -272,7 +272,7 @@
 			(pin power_in line
 				(at 0 17.78 270)
 				(length 2.54)
-				(name "VCC"
+				(name "VDD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -290,7 +290,7 @@
 			(pin bidirectional line
 				(at 15.24 10.16 180)
 				(length 2.54)
-				(name "~A0/D0"
+				(name "PA4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -308,7 +308,7 @@
 			(pin bidirectional line
 				(at 15.24 7.62 180)
 				(length 2.54)
-				(name "~A1/D1"
+				(name "PA5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -326,7 +326,7 @@
 			(pin bidirectional line
 				(at 15.24 5.08 180)
 				(length 2.54)
-				(name "A2/D2"
+				(name "PA6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -344,7 +344,7 @@
 			(pin bidirectional line
 				(at 15.24 2.54 180)
 				(length 2.54)
-				(name "A3/D3"
+				(name "PA7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -362,7 +362,7 @@
 			(pin bidirectional line
 				(at -15.24 2.54 0)
 				(length 2.54)
-				(name "D4/RXD"
+				(name "TOSC1/PB3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -380,7 +380,7 @@
 			(pin bidirectional line
 				(at -15.24 5.08 0)
 				(length 2.54)
-				(name "~D5/TXD"
+				(name "TOSC2/PB2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -398,7 +398,7 @@
 			(pin bidirectional line
 				(at 15.24 0 180)
 				(length 2.54)
-				(name "~A6/D6_SDA"
+				(name "PB1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -416,7 +416,7 @@
 			(pin bidirectional line
 				(at 15.24 -2.54 180)
 				(length 2.54)
-				(name "~A7/D7_SCL"
+				(name "PB0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -434,7 +434,7 @@
 			(pin bidirectional line
 				(at -15.24 10.16 0)
 				(length 2.54)
-				(name "~{RESET}/UPDI"
+				(name "PA0/RESET/UPDI"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -452,7 +452,7 @@
 			(pin bidirectional line
 				(at -15.24 -2.54 0)
 				(length 2.54)
-				(name "A8/D8_MOSI"
+				(name "PA1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -470,7 +470,7 @@
 			(pin bidirectional line
 				(at -15.24 -5.08 0)
 				(length 2.54)
-				(name "A9/D9_MISO"
+				(name "PA2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -488,7 +488,7 @@
 			(pin bidirectional line
 				(at -15.24 -7.62 0)
 				(length 2.54)
-				(name "~A10/D10_SCK"
+				(name "PA3/EXTCLK"
 					(effects
 						(font
 							(size 1.27 1.27)
