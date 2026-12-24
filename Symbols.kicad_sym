@@ -1528,7 +1528,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Heltec WiFi LoRa 32 V4.3 R8"
+	(symbol "Heltec WiFi LoRa 32 V4"
 		(pin_names
 			(offset 1.016)
 		)
@@ -1548,7 +1548,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "WiFi LoRa 32 V4.3 R8"
+		(property "Value" "WiFi LoRa 32 V4"
 			(at -25.4 -25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1571,7 +1571,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s.heltec.cn/download/WiFi_LoRa_32_V4-R8/datasheet/WiFi_LoRa_32_V4R8.pdf"
+		(property "Datasheet" "https://resource.heltec.cn/download/WiFi_LoRa_32_V4/datasheet/WiFi_LoRa_32_V4.2.0.pdf"
 			(at -3.048 -29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1583,7 +1583,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "ESP32-S3R8 development board; GPIOs are 3.3V only. Header signal names use Arduino GPIO numbering."
+		(property "Description" "ESP32-S3R2 development board; GPIOs are 3.3V only. ESP32-S3R2, 2MB PSRAM and 16MB external Flash. Header signal names use GPIO numbering."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1619,7 +1619,7 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "V4.3 R8"
+		(property "PARTREV" "V4"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1643,7 +1643,7 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://github.com/HelTecAutomation/HeltecWiKi/blob/main/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v4_r8_board/wifi-lora-32-v4_r8_board.md"
+		(property "SOURCE_URL" "https://wiki.heltec.org/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v4/"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1655,7 +1655,7 @@
 				(justify bottom)
 			)
 		)
-		(symbol "Heltec WiFi LoRa 32 V4.3 R8_1_0"
+		(symbol "Heltec WiFi LoRa 32 V4_1_0"
 			(rectangle
 				(start -25.4 -22.86)
 				(end 25.4 22.86)
@@ -2049,7 +2049,7 @@
 				)
 			)
 		)
-		(symbol "Heltec WiFi LoRa 32 V4.3 R8_2_0"
+		(symbol "Heltec WiFi LoRa 32 V4_2_0"
 			(rectangle
 				(start -27.94 -22.86)
 				(end 27.94 22.86)
