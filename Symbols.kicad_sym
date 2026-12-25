@@ -169,7 +169,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "ATtiny1614"
 		(exclude_from_sim no)
@@ -522,7 +521,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "ATtiny1616"
 		(exclude_from_sim no)
@@ -947,7 +945,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "BAT54S"
 		(pin_names
@@ -1189,7 +1186,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "BD50FC0FP"
 		(exclude_from_sim no)
@@ -1339,7 +1335,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "EZO-EC"
 		(pin_names
@@ -1526,7 +1521,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "Heltec WiFi LoRa 32 V4"
 		(pin_names
@@ -2387,7 +2381,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "Heltec WiFi LoRa 32 V3"
 		(pin_names
@@ -3248,7 +3241,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 
 	(symbol "LM2664M6X"
@@ -3476,7 +3468,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "MS5803-14BA"
 		(pin_names
@@ -3681,7 +3672,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "Pimoroni PGA2350"
 		(exclude_from_sim no)
@@ -4939,7 +4929,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "Poka Yoke UART"
 		(pin_names
@@ -5161,7 +5150,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "RT9166/A"
 		(exclude_from_sim no)
@@ -5322,7 +5310,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "Thermistor NTC"
 		(pin_numbers
@@ -5595,7 +5582,6 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(symbol "Heltec WiFi LoRa 32 V4.3 R8"
 		(pin_names
@@ -6456,6 +6442,5 @@
 				)
 			)
 		)
-		(embedded_fonts no)
 	)
 )
