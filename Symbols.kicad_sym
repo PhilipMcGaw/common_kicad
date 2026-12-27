@@ -254,7 +254,7 @@
 				)
 			)
 		)
-		(symbol "ATtiny1614-Arduino_0_1"
+		(symbol "ATtiny1614_0_1"
 			(rectangle
 				(start -12.7 15.24)
 				(end 12.7 -15.24)
@@ -267,7 +267,7 @@
 				)
 			)
 		)
-		(symbol "ATtiny1614-Arduino_1_1"
+		(symbol "ATtiny1614_1_1"
 			(pin power_in line
 				(at 0 17.78 270)
 				(length 2.54)
@@ -575,7 +575,7 @@
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(symbol "ATtiny1616-Arduino_0_1"
+		(symbol "ATtiny1616_0_1"
 			(rectangle
 				(start -17.78 12.7)
 				(end 17.78 -12.7)
@@ -583,7 +583,7 @@
 				(fill (type background))
 			)
 		)
-		(symbol "ATtiny1616-Arduino_1_1"
+		(symbol "ATtiny1616_1_1"
 			(pin power_in line
 				(at 0 15.24 270)
 				(length 2.54)
