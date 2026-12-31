@@ -2520,7 +2520,7 @@
 			(pin power_in line
 				(at 55.88 25.4 180)
 				(length 5.08)
-				(name "VEXT"
+				(name "Ve"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2538,7 +2538,7 @@
 			(pin bidirectional line
 				(at -55.88 12.7 0)
 				(length 5.08)
-				(name "U0_RXD/GPIO3/RX"
+				(name "U0_RXD/GPIO44/RX"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2556,7 +2556,7 @@
 			(pin bidirectional line
 				(at -55.88 15.24 0)
 				(length 5.08)
-				(name "U0_TXD/GPIO1/TX"
+				(name "U0_TXD/GPIO43/TX"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2574,7 +2574,7 @@
 			(pin input line
 				(at -55.88 20.32 0)
 				(length 5.08)
-				(name "~{RST}"
+				(name "RST"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2592,7 +2592,7 @@
 			(pin bidirectional line
 				(at 55.88 -17.78 180)
 				(length 5.08)
-				(name "PRG_BUTTON/TOUCH1/ADC2_1/GPIO0/0"
+				(name "PRG_BUTTON/GPIO0/0"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2610,7 +2610,7 @@
 			(pin bidirectional clock
 				(at 55.88 2.54 180)
 				(length 5.08)
-				(name "UO_RTS/V_SPI_QP/GPIO22/SCL/22"
+				(name "GPIO36/SPIIO7/FSPICLK/SUBSPICLK/VEXT_CTRL"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2628,7 +2628,7 @@
 			(pin bidirectional line
 				(at -55.88 0 0)
 				(length 5.08)
-				(name "LORA_MISO/UO_CTS/V_SPI_Q/GPIO19/19"
+				(name "GPIO35/SPIIO6/FSPID/SUBSPID/LED_WRITE"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2646,7 +2646,7 @@
 			(pin bidirectional line
 				(at 55.88 5.08 180)
 				(length 5.08)
-				(name "V_SPI_D/GPIO23/23"
+				(name "GPIO34/SPIIO5/FSPICS0/SUBSPICS0"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2664,7 +2664,7 @@
 			(pin bidirectional clock
 				(at -55.88 5.08 0)
 				(length 5.08)
-				(name "LORA_CS/V_SPI_CLK/GPIO18/18"
+				(name "GPIO33/SPIIO4/FSPIHD/SUBSPIHD"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2682,7 +2682,7 @@
 			(pin bidirectional clock
 				(at -55.88 2.54 0)
 				(length 5.08)
-				(name "LORA_SCK/V_SPI_CS0/GPIO5/5"
+				(name "GPIO47/SPICLK_P_DIFF/SUBSPICLK_P_DIFF"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2700,7 +2700,7 @@
 			(pin bidirectional clock
 				(at -55.88 -15.24 0)
 				(length 5.08)
-				(name "OLED_SCL/TOUCH3/HSPI_CSO/ADC2_3/GPIO15/15"
+				(name "GPIO48/SPICLK_N_DIFF/SUBSPICLK_N_DIFF"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2718,7 +2718,7 @@
 			(pin bidirectional line
 				(at 55.88 -2.54 180)
 				(length 5.08)
-				(name "TOUCH2/HSPI_WP/ADC2_2/GPIO2/2"
+				(name "GPIO26/SPICS1"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2736,7 +2736,7 @@
 			(pin bidirectional line
 				(at -55.88 -17.78 0)
 				(length 5.08)
-				(name "OLED_SDA/TOUCH0/HSPI_HD/ADC2_0/GPIO4/4"
+				(name "GPIO21/OLED_RST"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2754,7 +2754,7 @@
 			(pin bidirectional line
 				(at 55.88 7.62 180)
 				(length 5.08)
-				(name "U2_TXD/GPIO17/17"
+				(name "GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2772,7 +2772,7 @@
 			(pin bidirectional line
 				(at -55.88 -20.32 0)
 				(length 5.08)
-				(name "OLED_RST/U2_RXD/GPIO16/16"
+				(name "GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2844,7 +2844,7 @@
 			(pin bidirectional line
 				(at 55.88 20.32 180)
 				(length 5.08)
-				(name "ADC1_0/GPI36/36"
+				(name "GPIO37/ADC_CTRL/SPIDQS/FSPIQ/SUBSPIQ"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2862,7 +2862,7 @@
 			(pin bidirectional line
 				(at 55.88 17.78 180)
 				(length 5.08)
-				(name "ADC1_1/GPI37/37"
+				(name "GPIO46"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2880,7 +2880,7 @@
 			(pin bidirectional line
 				(at 55.88 15.24 180)
 				(length 5.08)
-				(name "ADC1_2/GPI38/38"
+				(name "GPIO45"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2898,7 +2898,7 @@
 			(pin bidirectional line
 				(at 55.88 12.7 180)
 				(length 5.08)
-				(name "ADC1_3/GPI39/39"
+				(name "GPIO42/MTMS"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2916,7 +2916,7 @@
 			(pin bidirectional line
 				(at -55.88 -10.16 0)
 				(length 5.08)
-				(name "LORA_DIO2/ADC1_6/GPI34/34"
+				(name "GPIO41/MTDI"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2934,7 +2934,7 @@
 			(pin bidirectional line
 				(at -55.88 -7.62 0)
 				(length 5.08)
-				(name "LORA_DIO1/ADC1_7/GPI35/35"
+				(name "GPIO40/MTDO"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2952,7 +2952,7 @@
 			(pin bidirectional clock
 				(at 55.88 -12.7 180)
 				(length 5.08)
-				(name "TOUCH9/ADC1_4/GPIO32/XTAL32/32"
+				(name "GPIO39/MTCK"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2970,7 +2970,7 @@
 			(pin bidirectional clock
 				(at 55.88 -10.16 180)
 				(length 5.08)
-				(name "TOUCH8/ADC1_5/GPIO33/XTAL32/33"
+				(name "GPIO38/FSPIWP/SUBSPIWP"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -2988,7 +2988,7 @@
 			(pin bidirectional line
 				(at 55.88 10.16 180)
 				(length 5.08)
-				(name "LED/DAC2/ADC2_8/GPIO25/25"
+				(name "GPIO1/ADC1_CH0/TOUCH1/VBAT_READ"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3006,7 +3006,7 @@
 			(pin bidirectional line
 				(at -55.88 -5.08 0)
 				(length 5.08)
-				(name "LORA_DIO0/DAC1/ADC2_9/GPIO26/26"
+				(name "GPIO2/ADC1_CH1/TOUCH2"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3024,7 +3024,7 @@
 			(pin bidirectional line
 				(at -55.88 -2.54 0)
 				(length 5.08)
-				(name "LORA_MOSI/TOUCH7/ADC2_7/GPIO27/27"
+				(name "GPIO3/ADC1_CH2/TOUCH3"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3042,7 +3042,7 @@
 			(pin bidirectional line
 				(at -55.88 7.62 0)
 				(length 5.08)
-				(name "LORA_RST/TOUCH6/ADC2_6/GPIO14/14"
+				(name "GPIO4/ADC1_CH3/TOUCH4"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3060,7 +3060,7 @@
 			(pin bidirectional line
 				(at 55.88 -7.62 180)
 				(length 5.08)
-				(name "TOUCH5/ADC2_5/GPIO12/12"
+				(name "GPIO5/ADC1_CH4/TOUCH5"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3078,7 +3078,7 @@
 			(pin bidirectional line
 				(at 55.88 -5.08 180)
 				(length 5.08)
-				(name "TOUCH4/ADC2_4/GPIO13/13"
+				(name "GPIO6/ADC1_CH5/TOUCH6"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3096,7 +3096,7 @@
 			(pin bidirectional line
 				(at 55.88 -20.32 180)
 				(length 5.08)
-				(name "VEXT_CONTROL/V_SPI_HD/GPIO21/SDA/21"
+				(name "GPIO7/ADC1_CH6/TOUCH7"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3162,7 +3162,7 @@
 			(pin power_out line
 				(at 55.88 25.4 180)
 				(length 5.08)
-				(name "VEXT"
+				(name "Ve"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3248,7 +3248,7 @@
 			(pin bidirectional line
 				(at -33.02 15.24 0)
 				(length 5.08)
-				(name "GPIO37"
+				(name "GPIO37/ADC_CTRL/SPIDQS/FSPIQ/SUBSPIQ"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3302,7 +3302,7 @@
 			(pin bidirectional line
 				(at -33.02 7.62 0)
 				(length 5.08)
-				(name "GPIO42"
+				(name "GPIO42/MTMS"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3320,7 +3320,7 @@
 			(pin bidirectional line
 				(at -33.02 5.08 0)
 				(length 5.08)
-				(name "GPIO41"
+				(name "GPIO41/MTDI"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3338,7 +3338,7 @@
 			(pin bidirectional line
 				(at -33.02 2.54 0)
 				(length 5.08)
-				(name "GPIO40"
+				(name "GPIO40/MTDO"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3356,7 +3356,7 @@
 			(pin bidirectional line
 				(at -33.02 0 0)
 				(length 5.08)
-				(name "GPIO39"
+				(name "GPIO39/MTCK"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3374,7 +3374,7 @@
 			(pin bidirectional line
 				(at -33.02 -2.54 0)
 				(length 5.08)
-				(name "GPIO38"
+				(name "GPIO38/FSPIWP/SUBSPIWP"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3392,7 +3392,7 @@
 			(pin bidirectional line
 				(at -33.02 -5.08 0)
 				(length 5.08)
-				(name "GPIO1"
+				(name "GPIO1/ADC1_CH0/TOUCH1/VBAT_READ"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3410,7 +3410,7 @@
 			(pin bidirectional line
 				(at -33.02 -7.62 0)
 				(length 5.08)
-				(name "GPIO2"
+				(name "GPIO2/ADC1_CH1/TOUCH2"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3428,7 +3428,7 @@
 			(pin bidirectional line
 				(at -33.02 -10.16 0)
 				(length 5.08)
-				(name "GPIO3"
+				(name "GPIO3/ADC1_CH2/TOUCH3"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3446,7 +3446,7 @@
 			(pin bidirectional line
 				(at -33.02 -12.7 0)
 				(length 5.08)
-				(name "GPIO4"
+				(name "GPIO4/ADC1_CH3/TOUCH4"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3464,7 +3464,7 @@
 			(pin bidirectional line
 				(at -33.02 -15.24 0)
 				(length 5.08)
-				(name "GPIO5"
+				(name "GPIO5/ADC1_CH4/TOUCH5"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3482,7 +3482,7 @@
 			(pin bidirectional line
 				(at -33.02 -17.78 0)
 				(length 5.08)
-				(name "GPIO6"
+				(name "GPIO6/ADC1_CH5/TOUCH6"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3500,7 +3500,7 @@
 			(pin bidirectional line
 				(at -33.02 -20.32 0)
 				(length 5.08)
-				(name "GPIO7"
+				(name "GPIO7/ADC1_CH6/TOUCH7"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3743,7 +3743,7 @@
 			(pin bidirectional line
 				(at -30.48 12.7 0)
 				(length 5.08)
-				(name "GPIO44"
+				(name "U0_RXD/GPIO44/RX"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3761,7 +3761,7 @@
 			(pin bidirectional line
 				(at -30.48 10.16 0)
 				(length 5.08)
-				(name "GPIO43"
+				(name "U0_TXD/GPIO43/TX"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3797,7 +3797,7 @@
 			(pin bidirectional line
 				(at -30.48 5.08 0)
 				(length 5.08)
-				(name "GPIO0"
+				(name "PRG_BUTTON/GPIO0/0"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3815,7 +3815,7 @@
 			(pin bidirectional line
 				(at -30.48 2.54 0)
 				(length 5.08)
-				(name "GPIO36"
+				(name "GPIO36/SPIIO7/FSPICLK/SUBSPICLK/VEXT_CTRL"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3833,7 +3833,7 @@
 			(pin bidirectional line
 				(at -30.48 0 0)
 				(length 5.08)
-				(name "GPIO35"
+				(name "GPIO35/SPIIO6/FSPID/SUBSPID/LED_WRITE"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3851,7 +3851,7 @@
 			(pin bidirectional line
 				(at -30.48 -2.54 0)
 				(length 5.08)
-				(name "GPIO34"
+				(name "GPIO34/SPIIO5/FSPICS0/SUBSPICS0"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3869,7 +3869,7 @@
 			(pin bidirectional line
 				(at -30.48 -5.08 0)
 				(length 5.08)
-				(name "GPIO33"
+				(name "GPIO33/SPIIO4/FSPIHD/SUBSPIHD"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3887,7 +3887,7 @@
 			(pin bidirectional line
 				(at -30.48 -7.62 0)
 				(length 5.08)
-				(name "GPIO47"
+				(name "GPIO47/SPICLK_P_DIFF/SUBSPICLK_P_DIFF"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3905,7 +3905,7 @@
 			(pin bidirectional line
 				(at -30.48 -10.16 0)
 				(length 5.08)
-				(name "GPIO48"
+				(name "GPIO48/SPICLK_N_DIFF/SUBSPICLK_N_DIFF"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3923,7 +3923,7 @@
 			(pin bidirectional line
 				(at -30.48 -12.7 0)
 				(length 5.08)
-				(name "GPIO26"
+				(name "GPIO26/SPICS1"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3941,7 +3941,7 @@
 			(pin bidirectional line
 				(at -30.48 -15.24 0)
 				(length 5.08)
-				(name "GPIO21"
+				(name "GPIO21/OLED_RST"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3959,7 +3959,7 @@
 			(pin bidirectional line
 				(at -30.48 -17.78 0)
 				(length 5.08)
-				(name "GPIO20"
+				(name "GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -3977,7 +3977,7 @@
 			(pin bidirectional line
 				(at -30.48 -20.32 0)
 				(length 5.08)
-				(name "GPIO19"
+				(name "GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4119,7 +4119,7 @@
 			(pin bidirectional line
 				(at -33.02 15.24 0)
 				(length 5.08)
-				(name "GPIO37"
+				(name "GPIO37/ADC_CTRL/SPIDQS/FSPIQ/SUBSPIQ"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4173,7 +4173,7 @@
 			(pin bidirectional line
 				(at -33.02 7.62 0)
 				(length 5.08)
-				(name "GPIO42"
+				(name "GPIO42/MTMS/GNSS_RST"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4191,7 +4191,7 @@
 			(pin bidirectional line
 				(at -33.02 5.08 0)
 				(length 5.08)
-				(name "GPIO41"
+				(name "GPIO41/MTDI/GNSS_PPS"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4209,7 +4209,7 @@
 			(pin bidirectional line
 				(at -33.02 2.54 0)
 				(length 5.08)
-				(name "GPIO40"
+				(name "GPIO40/MTDO/GNSS_WAKEUP"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4227,7 +4227,7 @@
 			(pin bidirectional line
 				(at -33.02 0 0)
 				(length 5.08)
-				(name "GPIO39"
+				(name "GPIO39/MTCK/GNSS_TX"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4245,7 +4245,7 @@
 			(pin bidirectional line
 				(at -33.02 -2.54 0)
 				(length 5.08)
-				(name "GPIO38"
+				(name "GPIO38/FSPIWP/SUBSPIWP/GNSS_RX"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4263,7 +4263,7 @@
 			(pin bidirectional line
 				(at -33.02 -5.08 0)
 				(length 5.08)
-				(name "GPIO1"
+				(name "GPIO1/ADC1_CH0/TOUCH1/VBAT_READ"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4281,7 +4281,7 @@
 			(pin bidirectional line
 				(at -33.02 -7.62 0)
 				(length 5.08)
-				(name "GPIO2"
+				(name "GPIO2/ADC1_CH1/TOUCH2"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4299,7 +4299,7 @@
 			(pin bidirectional line
 				(at -33.02 -10.16 0)
 				(length 5.08)
-				(name "GPIO3"
+				(name "GPIO3/ADC1_CH2/TOUCH3"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4317,7 +4317,7 @@
 			(pin bidirectional line
 				(at -33.02 -12.7 0)
 				(length 5.08)
-				(name "GPIO4"
+				(name "GPIO4/ADC1_CH3/TOUCH4"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4335,7 +4335,7 @@
 			(pin bidirectional line
 				(at -33.02 -15.24 0)
 				(length 5.08)
-				(name "GPIO5"
+				(name "GPIO5/ADC1_CH4/TOUCH5"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4353,7 +4353,7 @@
 			(pin bidirectional line
 				(at -33.02 -17.78 0)
 				(length 5.08)
-				(name "GPIO6"
+				(name "GPIO6/ADC1_CH5/TOUCH6"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4371,7 +4371,7 @@
 			(pin bidirectional line
 				(at -33.02 -20.32 0)
 				(length 5.08)
-				(name "GPIO7"
+				(name "GPIO7/ADC1_CH6/TOUCH7/VFEM_CONTROL"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4384,6 +4384,47 @@
 							(size 1.016 1.016)
 						)
 					)
+				)
+			)
+
+			(pin bidirectional line
+				(at -33.02 30.48 0)
+				(length 5.08)
+				(name "GPIO15/XTAL_32K_P"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "J4_1"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 27.94 0)
+				(length 5.08)
+				(name "GPIO16/XTAL_32K_N"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "J4_2"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 25.4 0)
+				(length 5.08)
+				(name "GPIO17/OLED_SDA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "J5_1"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 22.86 0)
+				(length 5.08)
+				(name "GPIO18/OLED_SCL"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "J5_2"
+					(effects (font (size 1.016 1.016)))
 				)
 			)
 		)
@@ -4533,7 +4574,7 @@
 				(at 55.88 22.86 180)
 				(length 5.08)
 				(hide yes)
-				(name "VEXT"
+				(name "Ve"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4551,7 +4592,7 @@
 			(pin bidirectional line
 				(at -55.88 10.16 0)
 				(length 5.08)
-				(name "U0_RXD/GPIO3/RX"
+				(name "U0_RXD/GPIO44/RX"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4569,7 +4610,7 @@
 			(pin bidirectional line
 				(at -55.88 12.7 0)
 				(length 5.08)
-				(name "U0_TXD/GPIO1/TX"
+				(name "U0_TXD/GPIO43/TX"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4605,7 +4646,7 @@
 			(pin bidirectional line
 				(at 55.88 -20.32 180)
 				(length 5.08)
-				(name "PRG_BUTTON/TOUCH1/ADC2_1/GPIO0/0"
+				(name "PRG_BUTTON/GPIO0/0"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4623,7 +4664,7 @@
 			(pin bidirectional clock
 				(at 55.88 0 180)
 				(length 5.08)
-				(name "UO_RTS/V_SPI_QP/GPIO22/SCL/22"
+				(name "GPIO36/36"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4641,7 +4682,7 @@
 			(pin bidirectional line
 				(at -55.88 -2.54 0)
 				(length 5.08)
-				(name "LORA_MISO/UO_CTS/V_SPI_Q/GPIO19/19"
+				(name "GPIO35/SPIIO6/FSPID/35"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4659,7 +4700,7 @@
 			(pin bidirectional line
 				(at 55.88 2.54 180)
 				(length 5.08)
-				(name "V_SPI_D/GPIO23/23"
+				(name "GPIO34/SPIIO5/FSPICS0/34"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4677,7 +4718,7 @@
 			(pin bidirectional clock
 				(at -55.88 2.54 0)
 				(length 5.08)
-				(name "LORA_CS/V_SPI_CLK/GPIO18/18"
+				(name "GPIO33/SPIIO4/FSPIHD/33"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4695,7 +4736,7 @@
 			(pin bidirectional clock
 				(at -55.88 0 0)
 				(length 5.08)
-				(name "LORA_SCK/V_SPI_CS0/GPIO5/5"
+				(name "GPIO47/47"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4713,7 +4754,7 @@
 			(pin bidirectional clock
 				(at -55.88 -17.78 0)
 				(length 5.08)
-				(name "OLED_SCL/TOUCH3/HSPI_CSO/ADC2_3/GPIO15/15"
+				(name "GPIO48/48"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4731,7 +4772,7 @@
 			(pin bidirectional line
 				(at 55.88 -5.08 180)
 				(length 5.08)
-				(name "TOUCH2/HSPI_WP/ADC2_2/GPIO2/2"
+				(name "GPIO26/SPICS1/26"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4749,7 +4790,7 @@
 			(pin bidirectional line
 				(at -55.88 -20.32 0)
 				(length 5.08)
-				(name "OLED_SDA/TOUCH0/HSPI_HD/ADC2_0/GPIO4/4"
+				(name "GPIO21/OLED_RST/21"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4767,7 +4808,7 @@
 			(pin bidirectional line
 				(at 55.88 5.08 180)
 				(length 5.08)
-				(name "U2_TXD/GPIO17/17"
+				(name "GPIO20/U1_CTS/ADC2_CH9/USB_D+/20"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4785,7 +4826,7 @@
 			(pin bidirectional line
 				(at -55.88 -22.86 0)
 				(length 5.08)
-				(name "OLED_RST/U2_RXD/GPIO16/16"
+				(name "GPIO19/U1_RTS/ADC2_CH8/USB_D-/19"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4801,8 +4842,9 @@
 				)
 			)
 			(pin power_in line
-				(at 55.88 -27.94 180)
+				(at 0 -35.56 90)
 				(length 5.08)
+				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -4858,7 +4900,7 @@
 			(pin bidirectional line
 				(at 55.88 17.78 180)
 				(length 5.08)
-				(name "ADC1_0/GPI36/36"
+				(name "GPIO37/SPIDQS/FSPIQ/SUBSPIQ/37"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4876,7 +4918,7 @@
 			(pin bidirectional line
 				(at 55.88 15.24 180)
 				(length 5.08)
-				(name "ADC1_1/GPI37/37"
+				(name "GPIO46/LED/46"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4894,7 +4936,7 @@
 			(pin bidirectional line
 				(at 55.88 12.7 180)
 				(length 5.08)
-				(name "ADC1_2/GPI38/38"
+				(name "GPIO45/45"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4912,7 +4954,7 @@
 			(pin bidirectional line
 				(at 55.88 10.16 180)
 				(length 5.08)
-				(name "ADC1_3/GPI39/39"
+				(name "GPIO42/MTMS/VGNSS_CONTROL/42"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4930,7 +4972,7 @@
 			(pin bidirectional line
 				(at -55.88 -12.7 0)
 				(length 5.08)
-				(name "LORA_DIO2/ADC1_6/GPI34/34"
+				(name "GPIO41/MTDI/GNSS_PPS/41"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4948,7 +4990,7 @@
 			(pin bidirectional line
 				(at -55.88 -10.16 0)
 				(length 5.08)
-				(name "LORA_DIO1/ADC1_7/GPI35/35"
+				(name "GPIO40/MTDO/VEXT_CONTROL/40"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4966,7 +5008,7 @@
 			(pin bidirectional clock
 				(at 55.88 -15.24 180)
 				(length 5.08)
-				(name "TOUCH9/ADC1_4/GPIO32/XTAL32/32"
+				(name "GPIO39/MTCK/GNSS_TX/39"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -4984,7 +5026,7 @@
 			(pin bidirectional clock
 				(at 55.88 -12.7 180)
 				(length 5.08)
-				(name "TOUCH8/ADC1_5/GPIO33/XTAL32/33"
+				(name "GPIO38/FSPIWP/GNSS_RX/38"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5002,7 +5044,7 @@
 			(pin bidirectional line
 				(at 55.88 7.62 180)
 				(length 5.08)
-				(name "LED/DAC2/ADC2_8/GPIO25/25"
+				(name "GPIO1/ADC1_CH0/TOUCH1/VBAT_READ/1"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5020,7 +5062,7 @@
 			(pin bidirectional line
 				(at -55.88 -7.62 0)
 				(length 5.08)
-				(name "LORA_DIO0/DAC1/ADC2_9/GPIO26/26"
+				(name "GPIO2/ADC1_CH1/TOUCH2/FEM_EN/2"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5038,7 +5080,7 @@
 			(pin bidirectional line
 				(at -55.88 -5.08 0)
 				(length 5.08)
-				(name "LORA_MOSI/TOUCH7/ADC2_7/GPIO27/27"
+				(name "GPIO3/ADC1_CH2/TOUCH3/3"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5056,7 +5098,7 @@
 			(pin bidirectional line
 				(at -55.88 5.08 0)
 				(length 5.08)
-				(name "LORA_RST/TOUCH6/ADC2_6/GPIO14/14"
+				(name "GPIO4/ADC1_CH3/TOUCH4/4"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5074,7 +5116,7 @@
 			(pin bidirectional line
 				(at 55.88 -10.16 180)
 				(length 5.08)
-				(name "TOUCH5/ADC2_5/GPIO12/12"
+				(name "GPIO5/ADC1_CH4/TOUCH5/PA_CTX/5"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5092,7 +5134,7 @@
 			(pin bidirectional line
 				(at 55.88 -7.62 180)
 				(length 5.08)
-				(name "TOUCH4/ADC2_4/GPIO13/13"
+				(name "GPIO6/ADC1_CH5/TOUCH6/6"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5110,7 +5152,7 @@
 			(pin bidirectional line
 				(at 55.88 -22.86 180)
 				(length 5.08)
-				(name "VEXT_CONTROL/V_SPI_HD/GPIO21/SDA/21"
+				(name "GPIO7/ADC1_CH6/TOUCH7/VFEM_CONTROL/7"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5128,7 +5170,7 @@
 		)
 		(symbol "Heltec WiFi LoRa 32 V4.3 R8_0_1"
 			(text "NOT CHECKED"
-				(at 7.874 32.004 0)
+				(at 44.196 32.258 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -5155,9 +5197,10 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at 55.88 -27.94 180)
+			(pin power_in line
+				(at 0 -35.56 90)
 				(length 5.08)
+				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -5194,7 +5237,7 @@
 			(pin power_out line
 				(at 55.88 22.86 180)
 				(length 5.08)
-				(name "VEXT"
+				(name "Ve"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5229,9 +5272,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -55.88 26.67 0)
+				(at -55.88 29.21 0)
 				(length 5.08)
-				(name "GPIO15"
+				(name "GPIO15/XTAL_32K_P"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5247,9 +5290,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -55.88 29.21 0)
+				(at -55.88 26.67 0)
 				(length 5.08)
-				(name "GPI016"
+				(name "GPIO16/XTAL_32K_N"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5267,7 +5310,7 @@
 			(pin bidirectional line
 				(at -55.88 24.13 0)
 				(length 5.08)
-				(name "GPIO17"
+				(name "GPIO17/OLED_SDA"
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -5285,7 +5328,7 @@
 			(pin bidirectional line
 				(at -55.88 21.59 0)
 				(length 5.08)
-				(name "GPI018"
+				(name "GPIO18/OLED_SCL"
 					(effects
 						(font
 							(size 1.016 1.016)

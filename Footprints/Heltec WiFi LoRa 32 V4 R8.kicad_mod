@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "Heltec WiIf LoRa 32 V4 R8"
+	(property "Value" "Heltec WiFi LoRa 32 V4 R8"
 		(at -10.95 14.605 0)
 		(layer "F.Fab")
 		(uuid "3960edd4-7d0c-4a03-9272-a86d5e81668d")
@@ -715,7 +715,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "47b00915-eb04-4cd8-991a-0353ccd0c1fb")
 	)
-	(pad "J4_5" thru_hole circle
+	(pad "J4_2" thru_hole circle
 		(at 21.5 -6.743352)
 		(size 1.408 1.408)
 		(drill 0.9)

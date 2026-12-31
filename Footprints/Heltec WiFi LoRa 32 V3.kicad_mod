@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "Heltec WiIf LoRa 32 V3"
+	(property "Value" "Heltec WiFi LoRa 32 V3"
 		(at -10.95 14.605 0)
 		(layer "F.Fab")
 		(uuid "32807941-4dd7-46ee-aa50-d1c5ac462d06")
