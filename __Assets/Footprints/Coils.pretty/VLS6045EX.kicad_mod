@@ -1,0 +1,189 @@
+(footprint "VLS6045EX"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "VLS6045EX"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=VLS6045EX-1R0N-H"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1b2c3d4-0000-0000-0000-000000000003")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "TDK VLS6045EX series shielded power inductor, 6.0x6.0x4.5mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1b2c3d4-0000-0000-0000-000000000004")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "RS Stock No." "2138199"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1b2c3d4-0000-0000-0000-000000000005")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.0 -3.0)
+		(end -3.0 -2.0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000010")
+	)
+	(fp_line
+		(start -3.0 -3.0)
+		(end 3.0 -3.0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000011")
+	)
+	(fp_line
+		(start -3.0 2.0)
+		(end -3.0 3.0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000012")
+	)
+	(fp_line
+		(start -3.0 3.0)
+		(end 3.0 3.0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000013")
+	)
+	(fp_line
+		(start 3.0 -3.0)
+		(end 3.0 -2.0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000014")
+	)
+	(fp_line
+		(start 3.0 2.0)
+		(end 3.0 3.0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000015")
+	)
+	(fp_line
+		(start -3.0 -3.0)
+		(end 3.0 -3.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000020")
+	)
+	(fp_line
+		(start -3.0 3.0)
+		(end -3.0 -3.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000021")
+	)
+	(fp_line
+		(start 3.0 -3.0)
+		(end 3.0 3.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000022")
+	)
+	(fp_line
+		(start 3.0 3.0)
+		(end -3.0 3.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000023")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000030")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.55 0)
+		(size 1.9 2.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000040")
+	)
+	(pad "2" smd rect
+		(at 2.55 0)
+		(size 1.9 2.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a1b2c3d4-0000-0000-0000-000000000041")
+	)
+	(embedded_fonts no)
+)
