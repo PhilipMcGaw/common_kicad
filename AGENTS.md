@@ -8,6 +8,10 @@ Existing code is grandfathered. Refactor it only when that code is edited, or wh
 
 Apply software rules to source code, build scripts, test code, and automation where relevant. Do not apply software-specific rules mechanically to hardware design files, generated artefacts, or documentation. Project-specific safety and interface requirements may strengthen the baseline but must not silently weaken it. Record justified deviations.
 
+## PCB layout and release standard
+
+Apply the repository's [PCB layout and release standard](PCB_LAYOUT_STANDARD.md) when creating or materially changing PCB layouts. Numeric constraints must be selected for the specific design, components, environment, and current fabricator process; do not turn supplier capability minima or generic calculator outputs into universal design rules. Record justified deviations and project-specific decisions with the design.
+
 ## Schematic drawing guidelines
 
 Use these conventions when creating or materially editing KiCad schematics. Treat them as readability guidelines and make a justified exception when following them would make a circuit harder to understand.
